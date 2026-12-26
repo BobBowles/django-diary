@@ -374,7 +374,7 @@ Version 5+ (Django 5 Development - TBA)
 
 ::
 
-    Django>=5.0, <6
+    Django~=5.2, <6
     django-datetime-widget2>=0.9.5
     DateTime>=5.2
     crispy_forms>=2.1
@@ -445,7 +445,7 @@ v1.x    3.8    1.11.29 Django 1 bugfix releases. django-model-utils==3.2.0
 v2.x    3.8    2.2.13  Django 2 bugfix releases. django-model-utils==4.0.0
 v3.x    3.8    3.2.20  Django 3 bugfix releases.
 v4.x    3.12+  4.2.17+ Django 4 bugfix releases.
-v5.x    3.12+  5.x     Django 5 development stream (TBA).
+v5.x    3.12+  5.x     Django 5 development stream.
 ======= ====== ======= =========================================================
 
 
