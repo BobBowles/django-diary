@@ -76,7 +76,7 @@ setup(
     author='Bob Bowles',
     author_email='bobjohnbowles@gmail.com',
     url='http://pypi.python.org/pypi/django-diary/',
-    license='MIT License',
+    license='MIT',
     keywords=["Diary", "Django",],
     classifiers=[
         "Programming Language :: Python",
@@ -84,9 +84,8 @@ setup(
         "Programming Language :: Python :: 3.12",
         "Development Status :: 3 - Alpha",
         "Environment :: Web Environment",
-        "Framework :: Django :: 4.2",
+        "Framework :: Django :: 5.2",
         "Intended Audience :: Developers",
-        "License :: OSI Approved :: MIT License",
         "Operating System :: POSIX :: Linux",  # TODO: only tested on Linux
         "Topic :: Internet :: WWW/HTTP",
         "Topic :: Internet :: WWW/HTTP :: Dynamic Content",
