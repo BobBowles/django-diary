@@ -103,7 +103,7 @@ setup(
         'diary.templatetags',
     ],
     install_requires=[
-        'Django~=4.2.17, <5',
+        'Django~=5.2.20',
         'django-datetime-widget2>=0.9.5',
         'DateTime>=5.2',
     ],
